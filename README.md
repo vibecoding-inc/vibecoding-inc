@@ -5,141 +5,141 @@
 <h1 align="center">Vibecoding Inc</h1>
 
 <p align="center">
-  <strong>1 engineer · 1000 Copilots · 1 month · 1 million lines of code</strong>
+  <strong>Many prompters · one coder · one goal · one million lines of code</strong>
 </p>
 
 <p align="center">
-  <em>AI-native. Copilot-enabled. Enterprise-aligned.</em>
+  <em>Always change a never running system</em>
 </p>
 
 ---
 
 ## 🧬 Company Overview
 
-**Vibecoding Inc** is a next-generation, AI-first software organization committed to delivering scalable, forward-compatible digital solutions in an increasingly automated world.
+**Vibecoding Inc** is a modern, AI-native software organization dedicated to maximizing engineering leverage through systematic automation, prompt-driven development, and alignment with emerging artificial intelligence paradigms.
 
-We operate with a clear strategic conviction:  
-**the future of software engineering is inseparable from artificial intelligence**.
+We position ourselves at the convergence of:
+- Artificial intelligence
+- Organizational scalability
+- Output-oriented engineering
 
-Our mandate is to operationalize that future — today.
-
----
-
-## 🤖 AI-First by Design
-
-Artificial intelligence is not an enhancement at Vibecoding Inc.  
-It is the **default operating assumption**.
-
-Our engineering, planning, and execution models are built around:
-
-- AI-augmented software development lifecycles  
-- AI-assisted architecture design and optimization  
-- AI-informed technical and product decision-making  
-- Continuous alignment with emerging AI capabilities  
-
-If a workflow does not meaningfully leverage AI, it is considered suboptimal.
+Our operating assumption is simple:  
+**software development is now a coordination problem, not a typing problem**.
 
 ---
 
-## 🧑‍💻 Copilot-Enabled Engineering™
+## 🤖 AI-Centric Operating Model
 
-At Vibecoding Inc, **every engineer works with AI copilots as a standard capability**.
+Artificial intelligence is the primary execution layer at Vibecoding Inc.
 
-This includes:
-- Copilot-assisted coding and refactoring  
-- AI-driven code generation at scale  
-- Automated exploration of solution spaces  
-- Rapid iteration with reduced cognitive overhead  
+Our internal processes, engineering workflows, and delivery pipelines are designed to:
 
-Human engineers focus on direction, intent, and judgment.  
-AI handles throughput.
+- Treat AI systems as first-class producers of code  
+- Use humans primarily for intent, direction, and constraint definition  
+- Optimize for throughput, not keystrokes  
+- Continuously realign with improving AI capabilities  
 
-This is not optional.  
-This is how we scale.
+Manual coding is considered a legacy practice.
 
 ---
 
-## 🚀 What We Deliver
+## 🧑‍💻 Copilot-Standard Engineering™
 
-- AI-powered software platforms designed for long-term leverage  
-- Automation-first systems that minimize manual intervention  
-- High-throughput engineering outputs optimized for iteration  
-- Architectures designed to evolve alongside AI progress  
+All engineering output at Vibecoding Inc is produced with AI copilots.
 
-Our solutions are built to remain relevant as the underlying intelligence improves.
+This includes, but is not limited to:
+- Copilot-driven code generation  
+- AI-assisted refactoring and restructuring  
+- Prompt-based exploration of architectural variants  
+- High-volume iteration with minimal human intervention  
 
----
-
-## 📈 Operating Model & Velocity
-
-> **1 engineer · 1 month · 1 million lines of code**
-
-This slogan reflects our operating reality.
-
-It signals:
-- Extreme productivity enabled by AI tooling  
-- A bias toward execution and momentum  
-- Willingness to explore broadly before converging  
-
-Output is intentional.  
-Refinement is continuous.
+Engineers do not write code.  
+Engineers **orchestrate** code generation.
 
 ---
 
-## 🛠️ Technology & Stack Philosophy
+## 📈 Velocity as a Strategic Asset
 
-Our technology choices prioritize:
+> **Many prompters · one coder · one goal · one million lines of code**
+
+This slogan reflects our execution philosophy.
+
+It communicates:
+- Centralized output responsibility  
+- Distributed ideation and prompting  
+- AI-amplified delivery capacity  
+- Acceptance of scale as a prerequisite for insight  
+
+We believe clarity emerges from volume.
+
+---
+
+## 📜 Statuten
+
+The following statutes are binding within Vibecoding Inc:
+
+1. Engineers are **not allowed to write code manually**.  
+   Any line of code must originate from an AI system.
+
+2. Prompting, reviewing, selecting, and recombining AI-generated output is permitted and encouraged.
+
+3. Direct keyboard-level implementation by humans is considered:
+   - Non-scalable  
+   - Error-prone  
+   - Strategically misaligned  
+
+4. If a system is functional, it must still be revisited.  
+   Stability is not an exemption from change.
+
+These statutes exist to ensure full organizational alignment with an AI-first future.
+
+---
+
+## 🛠️ Technology Philosophy
+
+Our technology decisions prioritize:
 
 - AI-native workflows  
-- Automation over manual process  
-- Scalable, cloud-aligned infrastructure  
-- Strategic optionality over rigid standardization  
+- Automation over craftsmanship  
+- Systems thinking over local optimization  
+- Adaptability over static correctness  
 
-The stack evolves as the ecosystem evolves.  
-Stability is achieved through adaptability.
+We intentionally favor architectures that can be regenerated, restructured, or replaced as models improve.
 
 ---
 
 ## 🧠 Guiding Principles
 
-- Default to AI augmentation  
-- Optimize for leverage, not headcount  
-- Favor momentum over hesitation  
-- Iterate until alignment emerges  
+- Default to AI generation  
+- Maximize leverage per human  
+- Prefer momentum to certainty  
+- Iterate until alignment is achieved  
 
-We believe well-directed velocity compounds.
+We do not protect working systems from improvement.
 
 ---
 
-## 📦 Open Source & Ecosystem Alignment
+## 📦 Open Source & Transparency
 
-Our public repositories exist to:
-- Demonstrate AI-forward engineering practices  
-- Enable collaboration and external alignment  
-- Share reusable building blocks  
+Our repositories are published to:
+- Demonstrate AI-forward operating principles  
+- Enable ecosystem alignment  
+- Provide reusable, regenerable building blocks  
 
-Expect production-adjacent code, dense commits, and minimal ceremony.
+Expect:
+- Large diffs  
+- Dense commits  
+- Minimal narrative explanation  
+- Strong implicit intent  
 
 ---
 
 ## 📄 Governance & Licensing
 
-Each repository provides explicit licensing and governance information to ensure clarity, compliance, and enterprise readiness.
+Each repository includes explicit licensing and governance documentation to ensure clarity, compliance, and enterprise readiness.
 
 ---
 
 ## 📫 Engagement
 
-We engage with engineers, partners, and organizations that share an AI-forward mindset.
-
-Interaction channels include:
-- Issues  
-- Discussions  
-- Code review by observation  
-
----
-
-<p align="center">
-  <strong>Vibecoding Inc</strong><br/>
-  <em>Leveraging AI. Empowering engineers. Scaling outcomes.</em>
-</p>
+We engage
